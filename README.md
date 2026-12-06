@@ -1,5 +1,7 @@
 # Neopixel LED Dome Light
 
+![Working neopixel dome](pics/PXL_20261206_041230613.jpg)
+
 A 3.5" half-dome light built on a Raspberry Pi Pico 2 and a 61-LED circular array. Each LED sits in its own channel inside a 3D-printed dome, and each channel is capped with a clear printed lens. The firmware runs 7 lighting effects.
 
 ## Wiring
