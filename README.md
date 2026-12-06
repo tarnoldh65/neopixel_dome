@@ -11,14 +11,14 @@ The LED array and the USB-C connector are both wired directly to the Pico.
                            ___________________________________
                           |             [ USB ]               |
                      VBUS | [ ] 40                       1 [ ] | GP0
- LED Array 5+ -------VSYS | [ ] 39                       2 [ ] | GP1
-                      GND | [ ] 38   (TP1) GND           3 [ ] | GND ----------LED Array Ground
+ LED Array +5V<------VSYS | [ ] 39                       2 [ ] | GP1
+                      GND | [ ] 38   (TP1) GND           3 [ ] | GND --------->LED Array Ground
                    3V3_EN | [ ] 37   (TP2) USB D-        4 [ ] | GP2
                      3.3V | [ ] 36   (TP3) USB D+        5 [ ] | GP3
                    ADC_VR | [ ] 35                       6 [ ] | GP4
                      AGND | [ ] 34                       7 [ ] | GP5
                      GP28 | [ ] 33                       8 [ ] | GND
-                      GND | [ ] 32   (TP4) GP23          9 [ ] | GP6----------LED Array Din
+                      GND | [ ] 32   (TP4) GP23          9 [ ] | GP6--------->LED Array Din
                      GP27 | [ ] 31   (TP5) GP25         10 [ ] | GP7
                      GP26 | [ ] 30   (TP6) BOOTSEL      11 [ ] | GP8
                       RUN | [ ] 29                      12 [ ] | GP9
@@ -113,3 +113,5 @@ This project was built with help from Claude:
 - **Base:** I designed `DomeLightBase.stl` myself, which took a couple of hours.
 
 All the dome and lens STL files were created in under 15 minutes, a job that would have taken me hours and several test prints.
+
+I found the built in neopixel driver was a bit lacking and the driver by Blaž Rolih to be better. The driver also uses code from Adafruit so credit where credit is due. I added the driver to this repo but for more information you can click here to get to [Blaž Rolih's Repo](https://github.com/blaz-r/pi_pico_neopixel)
