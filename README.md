@@ -9,30 +9,30 @@ A 3.5" half-dome light built on a Raspberry Pi Pico 2 and a 61-LED circular arra
 The LED array and the USB-C connector are both wired directly to the Pico.
 
 ```
-                             Raspberry Pi Pico (Bottom View)
-                           ___________________________________
-                          |             [ USB ]               |
-                     VBUS | [ ] 40                       1 [ ] | GP0
- LED Array +5V<------VSYS | [ ] 39                       2 [ ] | GP1
-                      GND | [ ] 38   (TP1) GND           3 [ ] | GND --------->LED Array Ground
-                   3V3_EN | [ ] 37   (TP2) USB D-        4 [ ] | GP2
-                     3.3V | [ ] 36   (TP3) USB D+        5 [ ] | GP3
-                   ADC_VR | [ ] 35                       6 [ ] | GP4
-                     AGND | [ ] 34                       7 [ ] | GP5
-                     GP28 | [ ] 33                       8 [ ] | GND
-                      GND | [ ] 32   (TP4) GP23          9 [ ] | GP6--------->LED Array Din
-                     GP27 | [ ] 31   (TP5) GP25         10 [ ] | GP7
-                     GP26 | [ ] 30   (TP6) BOOTSEL      11 [ ] | GP8
-                      RUN | [ ] 29                      12 [ ] | GP9
-                     GP22 | [ ] 28                      13 [ ] | GND
-                      GND | [ ] 27                      14 [ ] | GP10
-                     GP21 | [ ] 26                      15 [ ] | GP11
-                     GP20 | [ ] 25                      16 [ ] | GP12
-                     GP19 | [ ] 24                      17 [ ] | GP13
-                      GND | [ ] 23                      18 [ ] | GND
-                     GP18 | [ ] 22                      19 [ ] | GP14
-                     GP17 | [ ] 21    [ SWCLK GND SWDIO ] 20 [ ] | GP15
-                          |___________________________________|
+                               Raspberry Pi Pico (Bottom View)
+                           _______________________________________
+                          |                 [ USB ]               |
+                     VBUS | [ ] 40                          1 [ ] | GP0
+ LED Array +5V<------VSYS | [ ] 39                          2 [ ] | GP1
+                      GND | [ ] 38      (TP1) GND           3 [ ] | GND --------->LED Array Ground
+                   3V3_EN | [ ] 37      (TP2) USB D-        4 [ ] | GP2
+                     3.3V | [ ] 36      (TP3) USB D+        5 [ ] | GP3
+                   ADC_VR | [ ] 35                          6 [ ] | GP4
+                     AGND | [ ] 34                          7 [ ] | GP5
+                     GP28 | [ ] 33                          8 [ ] | GND
+                      GND | [ ] 32      (TP4) GP23          9 [ ] | GP6--------->LED Array Din
+                     GP27 | [ ] 31      (TP5) GP25         10 [ ] | GP7
+                     GP26 | [ ] 30      (TP6) BOOTSEL      11 [ ] | GP8
+                      RUN | [ ] 29                         12 [ ] | GP9
+                     GP22 | [ ] 28                         13 [ ] | GND
+                      GND | [ ] 27                         14 [ ] | GP10
+                     GP21 | [ ] 26                         15 [ ] | GP11
+                     GP20 | [ ] 25                         16 [ ] | GP12
+                     GP19 | [ ] 24                         17 [ ] | GP13
+                      GND | [ ] 23                         18 [ ] | GND
+                     GP18 | [ ] 22                         19 [ ] | GP14
+                     GP17 | [ ] 21    [ SWCLK GND SWDIO ]  20 [ ] | GP15
+                          |_______________________________________|
                             |    |     |     |
                             |    |     |     +----> (TP3) USB D+  [Data +]-----Green Wire-----|
                             |    |     +----------> (TP2) USB D-  [Data -]-----White Wire-----| USB Connector
